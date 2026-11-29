@@ -1,5 +1,12 @@
 JP / [EN](README_en.md)
 
+> [!CAUTION]
+> **このリポジトリは更新を終了しました。** J-Quants API V1 は 2026年6月1日に提供を終了し、V1 専用の本クライアントは動作しません。
+> V2 API には公式のツールを使ってください。
+> - Python: [jquants-api-client-python](https://github.com/J-Quants/jquants-api-client-python)（`pip install jquants-api-client`、V2・APIキー対応）
+> - 全データの一括取得: [jquants-cli](https://github.com/J-Quants/jquants-cli)（全エンドポイント・CSV/Parquet出力・バルクダウンロード対応）
+> - 移行の詳細: [V1 API から V2 API への変更点](https://jpx-jquants.com/ja/spec/migration-v1-v2)
+
 # JQuants Python Client
 このPythonクライアントは、[J-Quants API](https://jpx.gitbook.io/j-quants-ja/)を簡単に利用するためのラッパーです。金融データの取得、分析、アルゴリズムトレーディングの開発などに役立ちます。
 

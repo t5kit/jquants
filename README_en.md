@@ -1,5 +1,12 @@
 [JP](README.md) / EN
 
+> [!CAUTION]
+> **This repository is no longer maintained.** J-Quants API V1 was discontinued on June 1, 2026, and this V1-only client no longer works.
+> Please use the official tools for the V2 API:
+> - Python: [jquants-api-client-python](https://github.com/J-Quants/jquants-api-client-python) (`pip install jquants-api-client`, supports V2 / API keys)
+> - Bulk download of all data: [jquants-cli](https://github.com/J-Quants/jquants-cli) (all endpoints, CSV/Parquet output, bulk download)
+> - Migration details: [Changes from V1 API to V2 API](https://jpx-jquants.com/en/spec/migration-v1-v2)
+
 # JQuants Python Client
 This Python client serves as a wrapper for easy access to the [J-Quants API](https://jpx.gitbook.io/j-quants-en/), facilitating the retrieval, analysis of financial data, and the development of algorithmic trading strategies.
 
